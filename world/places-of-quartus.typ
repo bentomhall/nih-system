@@ -643,6 +643,9 @@ Another of the Abandoned, Nazorat lies north-west of Bolor Hold and near Zhapai 
 
 While Bolor works by strength of body and endurance, Nazorat, the City of Dominance, works by strength of mind. Torture is common. Blackmail is legal. They hire out small bands of spies and infiltrators, capable of invisibility and other "mental powers".
 
+=== Rauviz
+The city-state of Rauviz, located at the mouth of the Kaela River on the shore of Lake Coy'in, is the second city founded by the Council Lands after the Cataclysm. Until the start of the Time of Troubles, it billed itself as the Heart of the Continent, the shining jewel of commerce and wealth. But the Red Plague and the fall of the Federated Nations hit it hard. Almost 20% of its population died to the plague which took root in its grainaries; the resulting starvation, rioting, and chaos claimed more lives. And it was never self-sufficient, so in the post-plague years it had to grab territory from its neighbors and turn the common folks out to be farmers. It still is a substantial trade city, but Rabbiton has taken a lot of the shipping traffic and the road traffic mostly bypasses it. The sharp reduction in trade doesn't help either.
+
 === Scalefoot
 One of the nations formed from those left behind when the planar Hungering Frost retreated, Scalefoot is a mixed jazuu and goblin nation in the north-west Nocthian Caldera. A rough-and-ready, independent nation, it is ruled over (somewhat begrudgingly) by an ancient white dragon named Sargoranyx. It maintains trade relationships with both Byssia and Wyrmhold, and acts as a buffer for the Sigana; most trade with the latter occurs in Scalefoot territory.
 

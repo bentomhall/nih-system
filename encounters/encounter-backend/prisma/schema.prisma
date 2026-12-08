@@ -5,9 +5,89 @@
 
 generator client {
   provider = "prisma-client"
-  output   = ".\src\generated/prisma"
+  output   = "./src/generated/prisma"
 }
 
 datasource db {
   provider = "sqlite"
+}
+
+model User {
+  id Int @default(autoincrement()) @id
+  email String @unique
+  hash String
+  role String @default("member")
+  createdAt DateTime @default(now())
+  sessions Session[]
+  ownedMonsters Monster[]
+  ownedAbilities MonsterAbility[]
+  ownedAttacks MonsterAttack[]
+}
+
+model Session {
+  id Int @default(autoincrement()) @id
+  userId Int
+  token String
+  user User @relation(fields: [userId], references: [id])
+  @@index([userId])
+}
+
+model Monster {
+  id Int @default(autoincrement()) @id
+  ownerId Int
+  name String
+  type String
+  size String
+  ac String
+  hp String
+  speed String
+  strength Int
+  dexterity Int
+  constitution Int
+  intelligence Int
+  wisdom Int
+  charisma Int
+  skills String?
+  senses String
+  saves String?
+  languages String @default("--")
+  challenge String
+  proficiencyBonus Int
+  damageImmunities String?
+  conditionImmunities String?
+  damageResistances String?
+  damageVulnerabilities String?
+
+  owner User @relation(fields: [ownerId], references: [id])
+  @@index([ownerId])
+
+  attacks MonsterAttack[]
+  abilities MonsterAbility[]
+}
+
+model MonsterAttack {
+  id Int @default(autoincrement()) @id
+  ownerId Int
+  name String
+  type String
+  range String
+  attackBonus Int
+  onHit String
+  onMiss String?
+  owner User @relation(fields: [ownerId], references: [id])
+  @@index([ownerId])
+
+  monsters Monster[]
+}
+
+model MonsterAbility {
+  id Int @default(autoincrement()) @id
+  ownerId Int
+  name String
+  type String
+  description String
+  owner User @relation(fields: [ownerId], references: [id])
+  @@index([ownerId])
+
+  monsters Monster[]
 }
